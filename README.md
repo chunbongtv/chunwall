@@ -2,7 +2,7 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉 벽지도우미 1.2.3 설치 파일 받기](https://github.com/chunbongtv/chunwall/releases/download/v1.2.3/ChunbongWall_Setup_1.2.3.exe)
+### 👉 [춘봉 벽지도우미 1.2.4 설치 파일 받기](https://github.com/chunbongtv/chunwall/releases/download/v1.2.4/ChunbongWall_Setup_1.2.4.exe)
 
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunwall/releases)
 
@@ -23,12 +23,16 @@
 - 🖥 OBS 브라우저 소스 하나 (`http://localhost:8767/wall` · 1920×1080 · 배경 투명)
 - ⬆️ 버튼 하나로 업데이트 (서명 확인된 파일만 설치)
 
-## 🆕 이번 버전 (1.2.3)
+## 🆕 이번 버전 (1.2.4)
+
+- 🎨 ⭐ PRO 카드 꾸미기 테두리 색을 직접 고를 수 있어요 · 1단 테두리(기본 금색) 색 바꾸기 · 2단 테두리는 무지개 / 내가 고른 색 중에 골라요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**1.2.3 업데이트**
 
 - ⭐ PRO 개수별 그림이 일반 별풍선 그림과 같은 높이로 나와요 (가로로 아주 넓은 그림은 양옆이 살짝 잘려요)
 - 🖼 방송 요약 이미지 [저장 폴더 열기] 를 누르면 폴더 창이 관리 화면 뒤에 숨지 않고 맨 앞에 떠요
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **1.2.2 업데이트**
 
